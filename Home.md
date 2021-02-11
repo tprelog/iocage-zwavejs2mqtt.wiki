@@ -1,3 +1,12 @@
-**Coming Soon**
+:construction: under construction
 
-:construction:
+This plugin provides a simple console menu that can be used to upgrade zwavejs2mqtt at any time, without running a Plugin UPDATE
+
+### Config Directory
+
+`zwavejs2mqtt_store_dir` - The absolute path to the directory where all files will be stored. The default is `/usr/local/etc/zwavejs2mqtt` - After installing the plugin, this directory will be empty! If you plan to use an external dataset (strongly encouraged) I suggest you add your mount point _before_ configuring your Z-Wave device for the first time. By adding your mount point _first_, files will be stored externally from the start, avoiding the need to copy any pre-existing configuration from inside the jail!
+
+### App Directory
+
+`zwavejs2mqtt_app_dir` - The absolute path to the directory where zwavejs2mqtt is installed. The default is `/usr/local/share/zwavejs2mqtt` - This directory is completely removed during an upgrade. _Do not put `zwavejs2mqtt_store_dir` inside of `zwavejs2mqtt_app_dir` or it will be deleted._
+
