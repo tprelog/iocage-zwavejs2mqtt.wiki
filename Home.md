@@ -1,6 +1,14 @@
+<!-- markdownlint-disable MD001 -->
+<!-- markdownlint-disable MD041 -->
+
 :construction: under construction
 
-This plugin provides a simple console menu that can be used to upgrade zwavejs2mqtt at any time, without running a Plugin UPDATE
+:information_source: **A simple console menu is provided to help with *basic tasks***
+
+- This can be used to upgrade zwavejs2mqtt at any time, without running a Plugin UPDATE
+
+[console_menu]: https://raw.githubusercontent.com/wiki/tprelog/iocage-zwavejs2mqtt/img/v1_zj2m_console_menu.png
+[[[img/v1_zj2m_console_menu.png]]][console_menu]
 
 ### Config Directory
 
