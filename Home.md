@@ -1,7 +1,12 @@
 <!-- markdownlint-disable MD001 -->
 <!-- markdownlint-disable MD041 -->
 
-:construction: under construction
+_always under construction_ :construction:
+
+This page is intended to outline some supplemental information related to the TrueNAS Core Community Plugin
+
+---
+
 
 :information_source: **A simple console menu is provided to help with *basic tasks***
 
